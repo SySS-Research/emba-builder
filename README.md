@@ -41,7 +41,7 @@ To build the same for [VirtualBox](https://www.virtualbox.org/), run:
 
 Refer to `build.sh --help` for the meaning of the individual arguments and further customization options.
 
-The build process takes a few minutes and creates a VM image in the `images` directory.
+The build process takes a few minutes and creates a VM image in the `output` directory.
 Manually import it into you favourite VM management software and assign the necessary resources.
 
 **Important:** The EMBA installation in the VM image is not finished. EMBA
